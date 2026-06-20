@@ -15,4 +15,4 @@ A simple Python Project that generates QR Code from texts and URLs and save them
 
 ## AUTHOR
 Saanvi
-EEC (1st Year Project)
+(1st Year Project)
